@@ -1,0 +1,4 @@
+const toggle=document.querySelector('.toggle'), nav=document.querySelector('#nav');
+if(toggle&&nav)toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+document.querySelectorAll('img[data-photo]').forEach(img=>{const fail=()=>{img.hidden=true;};img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail();});
+const search=document.querySelector('#pubsearch');if(search)search.addEventListener('input',()=>{let count=0;const q=search.value.toLowerCase().trim();document.querySelectorAll('.pubgroup').forEach(g=>{let n=0;g.querySelectorAll('.pub').forEach(p=>{const match=(p.textContent+' '+g.dataset.year).toLowerCase().includes(q);p.hidden=!match;if(match)n++;});g.hidden=!n;count+=n;});document.querySelector('#noresults').hidden=!!count;});
