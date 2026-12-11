@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "title": "Insecticide Resistance",
+      "description": "Our research combines genomic, proteomic and metabolomic approaches to understand insecticide resistance. We study microRNA-mediated gene regulation in fall armyworm and evaluate insecticide susceptibility and resistance in field populations of agricultural pests, including the Asian corn borer (*Ostrinia furnacalis*) and tomato leafminer (*Phthorimaea absoluta*).",
+      "photo": "/images/research/resistance.jpg"
+    },
+    {
+      "title": "Honey Bee Research",
+      "description": "We investigate honey bee health and pest management using molecular physiology, toxicology and RNA interference (RNAi). Target pests include Varroa mites (*Varroa destructor*), small hive beetles (*Aethina tumida*) and hornets (*Vespa* spp.).",
+      "photo": "/images/research/honeybee.jpg"
+    },
+    {
+      "title": "Mode of Action of Fumigants",
+      "description": "We investigate the mechanisms of fumigant toxicity and resistance in stored-product insects, using the red flour beetle (*Tribolium castaneum*) as a model. Our work includes carbonyl sulfide and phosphine.",
+      "photo": "/images/research/fumigants.jpg"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "name": "Yu Jaesang",
+      "role": "Integrated M.S.–Ph.D. Student",
+      "photo": "/images/members/yu-jaesang.jpg"
+    },
+    {
+      "name": "Shin junwon",
+      "role": "Integrated M.S.–Ph.D. Student",
+      "photo": "/images/members/shin-junwon.jpg"
+    },
+    {
+      "name": "Hee jin Jung",
+      "role": "Integrated M.S.–Ph.D. Student",
+      "photo": "/images/members/hee-jin-jung.jpg"
+    },
+    {
+      "name": "Oh sheungtack",
+      "role": "Ph.D. Student",
+      "photo": "/images/members/oh-sheungtack.jpg"
+    },
+    {
+      "name": "KyungEun Lee",
+      "role": "M.S. Student",
+      "photo": "/images/members/kyungeun-lee.jpg"
+    },
+    {
+      "name": "Song byeong seob",
+      "role": "M.S. Student",
+      "photo": "/images/members/song-byeong-seob.jpg"
+    },
+    {
+      "name": "Kim youngsu",
+      "role": "M.S. Student",
+      "photo": "/images/members/kim-youngsu.jpg"
+    },
+    {
+      "name": "Jang woohyeok",
+      "role": "M.S. Student",
+      "photo": "/images/members/jang-woohyeok.jpg"
+    },
+    {
+      "name": "정용석",
+      "role": "M.S. Student",
+      "photo": "/images/members/jung-yongseok.jpg"
+    },
+    {
+      "name": "윤주영",
+      "role": "M.S. Student",
+      "photo": "/images/members/yoon-jooyoung.jpg"
+    },
+    {
+      "name": "Oh Chaeeun",
+      "role": "Undergraduate Researcher",
+      "photo": "/images/members/oh-chaeeun.jpg"
+    },
+    {
+      "name": "Lee jeongmin",
+      "role": "Former Member",
+      "photo": "/images/members/lee-jeongmin.jpg"
+    },
+    {
+      "name": "Hoe Nan Jeong",
+      "role": "Former Member",
+      "photo": "/images/members/hoe-nan-jeong.jpg"
+    },
+    {
+      "name": "Rashmi Manohar Mahalle",
+      "role": "Former Member",
+      "photo": "/images/members/rashmi-manohar-mahalle.jpg"
+    },
+    {
+      "name": "Lee wonseok",
+      "role": "Former Member",
+      "photo": "/images/members/lee-wonseok.jpg"
+    },
+    {
+      "name": "Na-Ri Shin",
+      "role": "Former Member",
+      "photo": "/images/members/na-ri-shin.jpg"
+    }
+  ]
+}

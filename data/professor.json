@@ -1,0 +1,38 @@
+{
+  "name": "Prof. Keon Mook Seong",
+  "affiliation": "Department of Applied Biology\nChungnam National University",
+  "photo": "/images/professor.jpg",
+  "biography": "Dr. Seong studied agricultural biology at Chungbuk National University and entomology at Seoul National University. He completed his doctorate in entomology at the University of Illinois Urbana-Champaign in 2017, working on the transcriptional regulation of insecticide resistance in *Drosophila*.",
+  "education": [
+    {
+      "period": "2017",
+      "description": "Ph.D., University of Illinois Urbana-Champaign"
+    },
+    {
+      "period": "2010",
+      "description": "Master's degree, Seoul National University"
+    },
+    {
+      "period": "2007",
+      "description": "B.S., Chungbuk National University"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2022–Present",
+      "description": "Faculty member, Chungnam National University"
+    },
+    {
+      "period": "2020–2022",
+      "description": "Assistant Professor, Kyungpook National University"
+    },
+    {
+      "period": "2017–2020",
+      "description": "Postdoctoral Researcher, Michigan State University"
+    },
+    {
+      "period": "2012–2017",
+      "description": "Research Assistant, University of Illinois Urbana-Champaign"
+    }
+  ]
+}
