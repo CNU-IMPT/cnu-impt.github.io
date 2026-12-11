@@ -1,0 +1,243 @@
+media:
+  input: images
+  output: /images
+content:
+- name: home
+  label: Home / 메인 화면
+  type: file
+  path: data/home.json
+  format: json
+  fields:
+  - name: university
+    label: 대학교
+    type: string
+  - name: title
+    label: 메인 제목
+    type: string
+  - name: department
+    label: 학과
+    type: string
+  - name: banner
+    label: 메인 배너 사진
+    type: image
+  - name: about_label
+    label: 소개 소제목
+    type: string
+  - name: about_title
+    label: 소개 제목
+    type: string
+  - name: about_description
+    label: 소개글
+    type: text
+- name: news
+  label: News / 연구실 소식
+  type: file
+  path: data/news.json
+  format: json
+  fields:
+  - name: items
+    label: 소식
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 제목
+      type: string
+      required: true
+    - name: date
+      label: 날짜
+      type: date
+    - name: description
+      label: 내용
+      type: text
+    - name: photo
+      label: 사진
+      type: image
+    - name: url
+      label: 관련 링크
+      type: string
+- name: professor
+  label: Professor / 교수님
+  type: file
+  path: data/professor.json
+  format: json
+  fields:
+  - name: name
+    label: 성함
+    type: string
+  - name: affiliation
+    label: 소속
+    type: text
+  - name: photo
+    label: 프로필 사진
+    type: image
+  - name: biography
+    label: 소개글
+    type: text
+    description: 학명 등 기울임꼴은 *학명* 형식으로 입력하세요.
+  - name: education
+    label: 학력
+    type: object
+    list: true
+    fields:
+    - name: period
+      label: 연도
+      type: string
+    - name: description
+      label: 학위 및 학교
+      type: string
+  - name: experience
+    label: 경력
+    type: object
+    list: true
+    fields:
+    - name: period
+      label: 기간
+      type: string
+    - name: description
+      label: 직책 및 소속
+      type: string
+- name: members
+  label: Members / 구성원
+  type: file
+  path: data/members.json
+  format: json
+  fields:
+  - name: items
+    label: 구성원 목록
+    type: object
+    list: true
+    fields:
+    - name: name
+      label: 이름
+      type: string
+      required: true
+    - name: role
+      label: 과정 및 직책
+      type: select
+      options:
+        values:
+        - Integrated M.S.–Ph.D. Student
+        - Ph.D. Student
+        - M.S. Student
+        - Undergraduate Researcher
+        - Undergraduate Student
+        - Postdoctoral Researcher
+        - Researcher
+        - Former Member
+      required: true
+    - name: photo
+      label: 사진
+      type: image
+      options:
+        path: images/members
+    - name: description
+      label: 추가 소개 (선택)
+      type: text
+- name: publications
+  label: Publications / 논문
+  type: file
+  path: data/publications.json
+  format: json
+  fields:
+  - name: items
+    label: 논문 목록
+    type: object
+    list: true
+    fields:
+    - name: year
+      label: 연도
+      type: number
+      required: true
+    - name: title
+      label: 제목
+      type: string
+      required: true
+      description: 학명 등 기울임꼴은 *학명* 형식으로 입력하세요.
+    - name: authors
+      label: 전체 저자
+      type: string
+    - name: journal
+      label: 학술지
+      type: string
+    - name: details
+      label: 권호·페이지·논문 번호
+      type: string
+    - name: url
+      label: DOI 또는 논문 링크
+      type: string
+- name: research
+  label: Research / 연구 분야
+  type: file
+  path: data/research.json
+  format: json
+  fields:
+  - name: items
+    label: 연구 분야
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 연구 분야명
+      type: string
+      required: true
+    - name: description
+      label: 연구 소개
+      type: text
+      description: 학명 등 기울임꼴은 *학명* 형식으로 입력하세요.
+    - name: photo
+      label: 연구 사진
+      type: image
+      options:
+        path: images/research
+- name: events
+  label: Events / 행사 사진
+  type: file
+  path: data/events.json
+  format: json
+  fields:
+  - name: items
+    label: 행사 목록
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: 행사명
+      type: string
+      required: true
+    - name: date
+      label: 날짜
+      type: date
+    - name: description
+      label: 행사 소개
+      type: text
+    - name: photos
+      label: 행사 사진
+      type: image
+      options:
+        multiple: true
+        path: images/events
+- name: opportunities
+  label: Opportunities / 모집
+  type: file
+  path: data/opportunities.json
+  format: json
+  fields:
+  - name: title
+    label: 제목
+    type: string
+  - name: description
+    label: 모집 안내
+    type: text
+  - name: contact
+    label: 연락처 및 지원 방법
+    type: text
+  - name: url
+    label: 관련 링크
+    type: string
+  - name: link_label
+    label: 링크 표시 문구
+    type: string
+settings:
+  content:
+    merge: true
