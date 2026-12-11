@@ -1,1 +1,128 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Laboratory of Insect Molecular Physiology and Toxicology, Chungnam National University"><title>Events | CNU IMPT</title><link rel="stylesheet" href="../css/style.css"><script src="../js/main.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="navwrap"><a class="brand" href="../index.html">CNU<span>·</span>IMPT</a><button class="toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../pages/news.html">News</a><a href="../pages/professor.html">Professor</a><a href="../pages/members.html">Members</a><a href="../pages/publications.html">Publications</a><a href="../pages/research.html">Research</a><a href="../pages/events.html" aria-current="page">Events</a><a href="../pages/opportunities.html">Opportunities</a></nav></div></header><main id="main"><div class="wrap page"><div class="pagehead"><p class="eyebrow">CNU IMPT / Events</p><h1>Events</h1><p>Conferences, lab gatherings and other activities.</p></div><div class="empty" id="events-empty">Event photographs will be posted here.</div><div id="event-list"></div><dialog id="lightbox"><button class="close" aria-label="Close photo">×</button><img alt="Selected event photo"><p></p></dialog><script src="../js/events.js" defer></script></div></main><footer><div class="wrap"><strong>Laboratory of Insect Molecular Physiology and Toxicology</strong><p>Department of Applied Biology · College of Agriculture and Life Sciences<br>Chungnam National University, Daejeon, Republic of Korea</p><small>© 2026 CNU IMPT. All rights reserved.</small></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Laboratory of Insect Molecular Physiology and Toxicology, Chungnam National University">
+  <title>Events | CNU IMPT</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .album-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+    .album-card {border:1px solid var(--line,#e1e6df);border-radius:7px;overflow:hidden;background:#fff}
+    .album-heading {padding:18px 18px 12px}
+    .album-heading h2 {font-size:1.2rem;margin:0 0 5px;overflow-wrap:anywhere}
+    .album-heading time {color:var(--muted,#66736b);font-size:.85rem}
+    .album-frame {position:relative;background:var(--soft,#f5f7f2);aspect-ratio:4/3;overflow:hidden}
+    .album-open {display:block;width:100%;height:100%;border:0;padding:0;background:transparent;cursor:zoom-in}
+    .album-open img {display:block;width:100%;height:100%;object-fit:cover}
+    .album-arrow {position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:1px solid #ffffff75;background:#19372bc9;color:#fff;font:26px/1 system-ui;display:grid;place-items:center;cursor:pointer;padding:0;z-index:2}
+    .album-arrow:hover {background:#19372b}
+    .album-prev {left:10px}.album-next {right:10px}
+    .album-count {position:absolute;bottom:10px;right:10px;pointer-events:none;color:white;background:#19372bd9;border-radius:20px;padding:3px 11px;font-size:.78rem;line-height:1.5}
+    .album-dots {display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:9px;padding:12px;min-height:38px}
+    .album-dot {width:9px;height:9px;border:0;border-radius:50%;background:#ccd5ca;cursor:pointer;padding:0}
+    .album-dot[aria-current="true"] {background:var(--green,#294b38)}
+    .album-desc {padding:0 18px 16px;margin:0;color:var(--muted,#66736b);white-space:pre-line;font-size:.9rem}
+    .album-unavailable {display:grid;place-items:center;height:100%;min-height:100px;color:var(--muted,#66736b);font-size:.9rem;text-align:center;padding:16px}
+    #album-viewer {background:#142c23;color:#fff;width:min(1050px,94vw);max-width:94vw;padding:12px 18px 16px;border:0;border-radius:8px}
+    #album-viewer::backdrop {background:#000d}
+    .viewer-top {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 0 8px}
+    .viewer-top h2 {color:white;font:600 1rem/1.5 system-ui;margin:0}
+    .viewer-close {border:0;color:#fff;background:transparent;font-size:30px;cursor:pointer;padding:0 8px;line-height:1.2}
+    .viewer-frame {position:relative;display:grid;place-items:center;min-height:120px;background:#0d2118}
+    #album-viewer img {width:100%;height: min(68vh,700px);max-width:100%;max-height:68vh;object-fit:contain;display:block}
+    .viewer-count {text-align:center;margin:10px 0 0;font-size:.9rem;color:#e5ece5}
+    @media(max-width:850px){.album-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.album-grid{grid-template-columns:1fr;gap:20px}#album-viewer{padding:10px}#album-viewer img{height:auto;max-height:70vh}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="navwrap">
+  <a class="brand" href="../index.html">CNU<span>·</span>IMPT</a>
+  <button class="toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="../index.html">Home</a><a href="news.html">News</a><a href="professor.html">Professor</a><a href="members.html">Members</a><a href="publications.html">Publications</a><a href="research.html">Research</a><a href="events.html" aria-current="page">Events</a><a href="opportunities.html">Opportunities</a>
+  </nav>
+</div></header>
+<main id="main"><div class="wrap page">
+  <div class="pagehead"><p class="eyebrow">CNU IMPT / Events</p><h1>Events</h1><p>Conferences, lab gatherings and other activities.</p></div>
+  <div class="empty" id="album-status" role="status">Loading events…</div>
+  <div class="album-grid" id="album-list"></div>
+  <dialog id="album-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-top"><h2 id="viewer-title"></h2><button class="viewer-close" type="button" aria-label="Close photo">×</button></div>
+    <div class="viewer-frame">
+      <img id="viewer-image" alt="">
+      <button type="button" class="album-arrow album-prev" aria-label="Previous photo">‹</button>
+      <button type="button" class="album-arrow album-next" aria-label="Next photo">›</button>
+    </div>
+    <p class="viewer-count" aria-live="polite"></p>
+  </dialog>
+</div></main>
+<footer><div class="wrap"><strong>Laboratory of Insect Molecular Physiology and Toxicology</strong><p>Department of Applied Biology · College of Agriculture and Life Sciences<br>Chungnam National University, Daejeon, Republic of Korea</p><small>© 2026 CNU IMPT. All rights reserved.</small></div></footer>
+<script>
+(() => {
+  'use strict';
+  const $ = (s, root=document) => root.querySelector(s);
+  const make = (tag, cls, text) => { const n=document.createElement(tag); if(cls)n.className=cls; if(text!=null)n.textContent=String(text);return n; };
+  const button=(cls,label,text)=>{const b=make('button',cls,text);b.type='button';b.setAttribute('aria-label',label);return b;};
+  const toggle=$('.toggle'),nav=$('#nav');
+  toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',String(nav.classList.toggle('open'))));
+  const list=$('#album-list'),status=$('#album-status'),viewer=$('#album-viewer'),large=$('#viewer-image');
+  const vprev=$('.album-prev',viewer),vnext=$('.album-next',viewer);
+  let active=null,returnFocus=null;
+  const base=new URL('../',location.href);
+  function safePhoto(path){
+    if(typeof path!=='string'||!path.trim())return '';
+    try{const u=new URL(path,base);return ['http:','https:'].includes(u.protocol)?u.href:'';}catch{return '';}
+  }
+  function showViewer(){
+    if(!active)return;
+    large.src=active.photos[active.index];large.alt=active.title+' — '+(active.index+1);
+    $('#viewer-title').textContent=active.title;
+    $('.viewer-count',viewer).textContent=(active.index+1)+' / '+active.photos.length;
+    vprev.hidden=vnext.hidden=active.photos.length<2;
+  }
+  function stepViewer(delta){if(active){active.move(delta);showViewer();}}
+  vprev.addEventListener('click',()=>stepViewer(-1));vnext.addEventListener('click',()=>stepViewer(1));
+  $('.viewer-close',viewer).addEventListener('click',()=>viewer.close());
+  viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close();}});
+  viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();stepViewer(e.key==='ArrowLeft'?-1:1);}});
+  viewer.addEventListener('close',()=>{active=null;returnFocus?.focus();returnFocus=null;});
+  function render(event){
+    const title=String(event.title||'Event');
+    const photos=(Array.isArray(event.photos)?event.photos:[event.photos]).map(safePhoto).filter(Boolean);
+    const card=make('article','album-card'),heading=make('div','album-heading');
+    heading.append(make('h2',null,title));
+    if(event.date){const t=make('time',null,event.date);t.dateTime=event.date;heading.append(t);}
+    card.append(heading);
+    const frame=make('div','album-frame');card.append(frame);
+    if(photos.length){
+      const open=button('album-open','Enlarge '+title),img=make('img');img.loading='lazy';open.append(img);
+      const prev=button('album-arrow album-prev','Previous photo','‹'),next=button('album-arrow album-next','Next photo','›'),count=make('span','album-count');
+      frame.append(open,prev,next,count);
+      const dots=make('div','album-dots');
+      const state={title,photos,index:0,move(delta){select(this.index+delta);}};
+      const dotButtons=photos.map((_,i)=>{const b=button('album-dot','Show photo '+(i+1));b.addEventListener('click',()=>select(i));dots.append(b);return b;});
+      function select(i){state.index=(i+photos.length)%photos.length;img.src=photos[state.index];img.alt=title+' — '+(state.index+1);count.textContent=(state.index+1)+' / '+photos.length;dotButtons.forEach((b,j)=>b.setAttribute('aria-current',String(j===state.index)));}
+      prev.addEventListener('click',()=>state.move(-1));next.addEventListener('click',()=>state.move(1));
+      open.addEventListener('click',()=>{active=state;returnFocus=open;showViewer();viewer.showModal();});
+      frame.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();state.move(e.key==='ArrowLeft'?-1:1);}});
+      let touchX=null;frame.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].clientX;},{passive:true});frame.addEventListener('touchend',e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;touchX=null;if(Math.abs(dx)>55)state.move(dx>0?-1:1);},{passive:true});
+      if(photos.length<2){prev.hidden=next.hidden=dots.hidden=true;}
+      card.append(dots);select(0);
+    }else{frame.append(make('div','album-unavailable','Photographs will be added.'));}
+    if(event.description)card.append(make('p','album-desc',event.description));
+    list.append(card);
+  }
+  fetch(new URL('data/events.json',base),{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(data=>{
+    if(!Array.isArray(data.items))throw new Error('Invalid event data');
+    list.replaceChildren();
+    const items=data.items.filter(e=>e&&typeof e==='object').sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+    status.hidden=items.length>0;if(!items.length)status.textContent='Event photographs will be posted here.';
+    items.forEach(render);
+  }).catch(err=>{console.error('Events:',err);status.hidden=false;status.textContent='Events could not be loaded. Please refresh the page.';});
+})();
+</script>
+</body>
+</html>
