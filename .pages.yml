@@ -167,7 +167,7 @@ content:
       label: DOI 또는 논문 링크
       type: string
 - name: research
-  label: Research / 연구 분야
+  label: Research Areas / 홈 연구 분야
   type: file
   path: data/research.json
   format: json
@@ -190,6 +190,51 @@ content:
       type: image
       options:
         path: images/research
+- name: research_page
+  label: Research / 상세 연구 페이지
+  type: file
+  path: data/research-page.json
+  format: json
+  fields:
+  - name: title
+    label: 페이지 제목
+    type: string
+  - name: show_content
+    label: 상세 연구 내용 전체 표시
+    type: boolean
+    default: true
+  - name: subtitle
+    label: 페이지 소개글
+    type: text
+  - name: items
+    label: 상세 연구 프로젝트
+    type: object
+    list: true
+    fields:
+    - name: visible
+      label: 홈페이지에 표시
+      type: boolean
+      default: true
+    - name: title
+      label: 연구 제목
+      type: string
+      required: true
+    - name: description
+      label: 상세 연구 내용
+      type: text
+      description: 학명은 *학명* 형태로 입력하면 기울임꼴로 표시됩니다.
+    - name: photos
+      label: 연구 사진 및 그림
+      type: image
+      options:
+        multiple: true
+        path: images/research
+    - name: url
+      label: 관련 논문 또는 자료 링크 (선택)
+      type: string
+    - name: link_label
+      label: 링크에 표시할 글자 (선택)
+      type: string
 - name: events
   label: Events / 행사 사진
   type: file
