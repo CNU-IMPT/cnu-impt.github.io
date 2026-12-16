@@ -1,1 +1,121 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Laboratory of Insect Molecular Physiology and Toxicology, Chungnam National University"><title>Research | CNU IMPT</title><link rel="stylesheet" href="../css/style.css"><script src="../js/main.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="navwrap"><a class="brand" href="../index.html">CNU<span>·</span>IMPT</a><button class="toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../pages/news.html">News</a><a href="../pages/professor.html">Professor</a><a href="../pages/members.html">Members</a><a href="../pages/publications.html">Publications</a><a href="../pages/research.html" aria-current="page">Research</a><a href="../pages/events.html">Events</a><a href="../pages/opportunities.html">Opportunities</a></nav></div></header><main id="main"><div class="wrap page"><div class="pagehead"><p class="eyebrow">CNU IMPT / Research</p><h1>Research</h1><p>Molecular and physiological approaches to sustainable pest management.</p></div><article class="researchrow" id="1"><div class="photo "><img src="../images/research/resistance.jpg" alt="Insecticide Resistance" loading="lazy" data-photo><span class="photo-fallback" aria-hidden="true">Photo to be added</span></div><div><p class="eyebrow">RESEARCH AREA 01</p><h2>Insecticide Resistance</h2><p>Our research combines genomic, proteomic and metabolomic approaches to understand insecticide resistance. We study microRNA-mediated gene regulation in fall armyworm and evaluate insecticide susceptibility and resistance in field populations of agricultural pests, including the Asian corn borer (<i>Ostrinia furnacalis</i>) and tomato leafminer (<i>Phthorimaea absoluta</i>).</p></div></article><article class="researchrow" id="2"><div class="photo "><img src="../images/research/honeybee.jpg" alt="Honey Bee Research" loading="lazy" data-photo><span class="photo-fallback" aria-hidden="true">Photo to be added</span></div><div><p class="eyebrow">RESEARCH AREA 02</p><h2>Honey Bee Research</h2><p>We investigate honey bee health and pest management using molecular physiology, toxicology and RNA interference (RNAi). Target pests include Varroa mites (<i>Varroa destructor</i>), small hive beetles (<i>Aethina tumida</i>) and hornets (<i>Vespa</i> spp.).</p></div></article><article class="researchrow" id="3"><div class="photo "><img src="../images/research/fumigants.jpg" alt="Mode of Action of Fumigants" loading="lazy" data-photo><span class="photo-fallback" aria-hidden="true">Photo to be added</span></div><div><p class="eyebrow">RESEARCH AREA 03</p><h2>Mode of Action of Fumigants</h2><p>We investigate the mechanisms of fumigant toxicity and resistance in stored-product insects, using the red flour beetle (<i>Tribolium castaneum</i>) as a model. Our work includes carbonyl sulfide and phosphine.</p></div></article></div></main><footer><div class="wrap"><strong>Laboratory of Insect Molecular Physiology and Toxicology</strong><p>Department of Applied Biology · College of Agriculture and Life Sciences<br>Chungnam National University, Daejeon, Republic of Korea</p><small>© 2026 CNU IMPT. All rights reserved.</small></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Research at the Laboratory of Insect Molecular Physiology and Toxicology, Chungnam National University">
+  <title>Research | CNU IMPT</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    #research-projects .project-entry {padding:30px 0;border-bottom:1px solid var(--line,#e1e6df)}
+    #research-projects .project-entry.with-photo {display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:35px;align-items:start}
+    #research-projects .project-image {width:100%;height:auto;display:block;border-radius:4px;object-fit:contain}
+    #research-projects .project-gallery {display:grid;gap:12px}
+    #research-projects .project-body {min-width:0;overflow-wrap:anywhere}
+    #research-projects .project-body h2 {margin-top:0;margin-bottom:14px}
+    #research-projects .project-body p {margin-bottom:12px}
+    #research-projects .project-text {white-space:pre-wrap}
+    #research-status {color:var(--muted,#66736b);padding:12px 0}
+    #research-projects [hidden],#research-status[hidden] {display:none!important}
+    @media(max-width:850px){#research-projects .project-entry.with-photo{grid-template-columns:1fr;gap:20px}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="navwrap">
+  <a class="brand" href="../index.html">CNU<span>·</span>IMPT</a>
+  <button class="toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="../index.html">Home</a><a href="news.html">News</a><a href="professor.html">Professor</a><a href="members.html">Members</a><a href="publications.html">Publications</a><a href="research.html" aria-current="page">Research</a><a href="events.html">Events</a><a href="opportunities.html">Opportunities</a>
+  </nav>
+</div></header>
+<main id="main"><div class="wrap page">
+  <div class="pagehead"><p class="eyebrow">CNU IMPT / Research</p><h1 id="research-title">Research</h1><p id="research-subtitle" hidden></p></div>
+  <div id="research-status" role="status">Loading research projects…</div>
+  <div id="research-projects"></div>
+</div></main>
+<footer><div class="wrap"><strong>Laboratory of Insect Molecular Physiology and Toxicology</strong><p>Department of Applied Biology · College of Agriculture and Life Sciences<br>Chungnam National University, Daejeon, Republic of Korea</p><small>© 2026 CNU IMPT. All rights reserved.</small></div></footer>
+<script>
+(() => {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const create = (tag, cls, value) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (value != null) node.textContent = String(value);
+    return node;
+  };
+  const toggle = $('.toggle'), nav = $('#nav');
+  toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(nav.classList.toggle('open'))));
+  const list = $('#research-projects'), status = $('#research-status');
+  const base = new URL('../', location.href);
+  const text = value => typeof value === 'string' ? value.trim() : '';
+  function safeURL(value) {
+    if (!text(value)) return '';
+    try {
+      const u = new URL(value, base);
+      return ['http:', 'https:'].includes(u.protocol) ? u.href : '';
+    } catch { return ''; }
+  }
+  // Interpret only literal *italic* pairs; no arbitrary HTML from CMS fields.
+  function formatted(node, value) {
+    String(value || '').split(/(\*[^*\n]+\*)/g).forEach(part => {
+      if (/^\*[^*\n]+\*$/.test(part)) node.append(create('i', '', part.slice(1,-1)));
+      else node.append(document.createTextNode(part));
+    });
+  }
+  function render(d) {
+    if (!d || !Array.isArray(d.items)) throw Error('Invalid research page data');
+    $('#research-title').textContent = text(d.title) || 'Research';
+    const subtitle = $('#research-subtitle');
+    const visible = d.show_content !== false;
+    subtitle.textContent = visible ? text(d.subtitle) : '';
+    subtitle.hidden = !subtitle.textContent;
+    list.replaceChildren();
+    const items = visible ? d.items.filter(p => p && p.visible !== false && (text(p.title) || text(p.description))) : [];
+    items.forEach(p => {
+      const section = create('article', 'project-entry');
+      const paths = (Array.isArray(p.photos) ? p.photos : [p.photos]).map(safeURL).filter(Boolean);
+      if (paths.length) {
+        section.classList.add('with-photo');
+        const gallery = create('div','project-gallery');
+        let remaining = paths.length;
+        paths.forEach(src => {
+          const img = create('img','project-image');
+          img.alt = text(p.title) || 'Research project image';
+          img.loading = 'lazy';
+          img.addEventListener('error', () => {
+            img.remove();
+            if (--remaining === 0) {gallery.remove();section.classList.remove('with-photo');}
+          });
+          img.src = src;
+          gallery.append(img);
+        });
+        section.append(gallery);
+      }
+      const body = create('div','project-body');
+      if (text(p.title)) body.append(create('h2','',p.title));
+      if (text(p.description)) {
+        const paragraph = create('p','project-text');
+        formatted(paragraph,p.description);
+        body.append(paragraph);
+      }
+      const href = safeURL(p.url);
+      if (href) {
+        const link = create('a','',text(p.link_label)||'Related publication');
+        link.href = href; link.target='_blank'; link.rel='noopener noreferrer';
+        body.append(link);
+      }
+      section.append(body); list.append(section);
+    });
+    status.hidden = items.length > 0;
+    status.textContent = items.length ? '' : 'Research projects will be updated.';
+  }
+  fetch(new URL('data/research-page.json',base), {cache:'no-cache'})
+    .then(response => {if(!response.ok)throw Error('HTTP '+response.status);return response.json();})
+    .then(render)
+    .catch(error => {console.error('Research page:',error);status.hidden=false;status.textContent='Research projects are temporarily unavailable.';});
+})();
+</script>
+</body>
+</html>
